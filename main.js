@@ -42,7 +42,8 @@ f.addEventListener('submit',async e=>{
   const b=$('button',f);b.disabled=true;say('Gönderiliyor…');
   try{
     const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
-    if(!r.ok)throw 0;
+    const data=await r.json();
+    if(!r.ok||!data.success)throw new Error(data.message||'Form gönderilemedi');
     f.reset();say('Teşekkürler! Mesajınız bize ulaştı, kısa sürede dönüş yapacağız.','ok');
   }catch{say('Gönderilemedi. Lütfen tekrar deneyin veya Instagram\'dan yazın.','err')}
   b.disabled=false;

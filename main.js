@@ -19,7 +19,7 @@ const setMenu=open=>{
   if(shouldOpen){
     const firstLink=$('a',menu);
     if(firstLink) firstLink.focus({preventScroll:true});
-  }else if(burger===document.activeElement){
+  }else if(menu.contains(document.activeElement)){
     burger.focus({preventScroll:true});
   }
 };

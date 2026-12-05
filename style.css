@@ -148,33 +148,3 @@ nav a[aria-current="location"]:not(.nav-cta){text-shadow:0 0 18px rgba(86,221,25
   .reveal{will-change:auto}
   #menu{transition:none}
 }
-
-/* WebÇizim vibrant premium layer */
-:root{--bg:#080817;--pink:#ff70c6}
-body{background:radial-gradient(ellipse at 50% -25%,rgba(95,74,205,.22),transparent 56%),linear-gradient(rgba(157,166,255,.027) 1px,transparent 1px),linear-gradient(90deg,rgba(157,166,255,.027) 1px,transparent 1px),#080817;background-size:auto,62px 62px,62px 62px}
-h1 span,h2 span{background:linear-gradient(105deg,#fff 0%,#73eaff 34%,#a48aff 69%,#ff8bd5 100%);background-size:220% auto;animation:gradientFlow 8s linear infinite}
-@keyframes gradientFlow{to{background-position:220% center}}
-.ambient{opacity:.2}
-.hero{background:radial-gradient(ellipse at 80% 48%,rgba(111,77,255,.12),transparent 44%)}
-.hero-glow{background:radial-gradient(circle,rgba(111,77,255,.28),transparent 68%);animation:heroGlow 8s ease-in-out infinite alternate}
-@keyframes heroGlow{to{transform:translate(-28px,22px) scale(1.13);opacity:.65}}
-.btn-primary{background:linear-gradient(105deg,#62e9ff,#a28aff 60%,#ff8bd5);background-size:180% auto;box-shadow:0 10px 32px #715dff44,inset 0 1px #ffffff88}
-.btn-primary:hover{background-position:100% center;box-shadow:0 15px 42px #715dff66,0 0 24px #51e5ff44}
-.service-card{background:linear-gradient(145deg,#171a38ed,#101126ee);border-color:#a7a9ef25;box-shadow:0 18px 45px #0003}
-.service-card:before{background:radial-gradient(320px circle at var(--pointer-x,50%) var(--pointer-y,50%),#7768ff35,transparent 70%)}
-.service-card:hover{border-color:#8e8cff88;box-shadow:0 26px 60px #0006,0 0 35px #6d62ff1c}
-.portfolio-card{background:linear-gradient(120deg,#1b1a40,#101329 65%,#17132c);border-color:#8d86ff50}
-.portfolio-card:before{background:#745dff;opacity:.22}
-.portfolio-preview{background:#0a0c20;border-color:#a6aaff55}
-.portfolio-preview:hover{box-shadow:0 32px 75px #0009,0 0 35px #7d6cff30}
-.scope-note{display:flex;align-items:flex-start;gap:9px;margin-top:20px;padding:13px 16px;border:1px solid #8d8dca25;border-radius:10px;background:#ffffff05;color:#a9aec8;font-size:.79rem}
-.scope-note span{color:var(--cyan)}
-.faq-section{padding-top:85px}
-.faq-list{border-top:1px solid var(--line)}
-.faq-list details{border-bottom:1px solid var(--line)}
-.faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 4px;cursor:pointer;list-style:none;font-weight:700}
-.faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary span{color:var(--cyan);font-size:1.35rem;transition:transform .25s}
-.faq-list details[open] summary span{transform:rotate(45deg)}
-.faq-list details p{max-width:760px;padding:0 30px 20px 4px;color:var(--muted);font-size:.91rem}
-@media(max-width:760px){.faq-section{padding-top:68px}}

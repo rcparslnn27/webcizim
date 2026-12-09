@@ -138,3 +138,24 @@ h1 span{background:linear-gradient(100deg,#f2f7ff 8%,#4da3ff 48%,#174f91 82%,#af
 .contact-box{border-color:rgba(120,186,255,.2);background:radial-gradient(circle at 85% 10%,rgba(40,130,235,.24),transparent 36%),linear-gradient(120deg,#12345f,#07172f)}
 .footer{border-color:var(--line)}
 @media(max-width:760px){.nav nav.open{background:#0d2547;border-color:var(--line)}}
+
+/* Evarniva real-estate demo showcase */
+.showcase{padding-bottom:95px}
+.evarniva-demo{display:block;overflow:hidden;border:1px solid rgba(120,186,255,.24);border-radius:20px;background:linear-gradient(135deg,#0d2547,#07172f);box-shadow:0 28px 80px rgba(0,0,0,.28);transition:transform .25s,border-color .25s,box-shadow .25s}
+.evarniva-demo:hover{transform:translateY(-5px);border-color:#4da3ff;box-shadow:0 32px 90px rgba(20,100,190,.2)}
+.evarniva-preview{padding:22px;background:linear-gradient(135deg,#dceaff 0%,#b5d5f5 48%,#8db9e8 100%);color:#102746}
+.evarniva-topline{display:flex;justify-content:space-between;align-items:center;font:800 13px Manrope;letter-spacing:1.2px}
+.evarniva-topline span+span{font-size:9px;letter-spacing:2px;color:#536b89}
+.evarniva-visual{position:relative;isolation:isolate;overflow:hidden;min-height:300px;margin-top:18px;padding:45px 38px;border-radius:12px;background:linear-gradient(110deg,rgba(7,23,47,.88),rgba(13,55,99,.54)),linear-gradient(135deg,#397fc8,#17365f);color:#fff}
+.evarniva-kicker{display:block;font-size:10px;letter-spacing:2.2px;color:#b5d5f5;margin-bottom:18px}
+.evarniva-visual strong{display:block;font:800 clamp(32px,5vw,54px)/1.08 Manrope;letter-spacing:-2px;max-width:520px}
+.evarniva-visual-cta{display:inline-flex;margin-top:24px;padding:11px 16px;border:1px solid rgba(255,255,255,.5);border-radius:30px;font-size:11px;font-weight:700}
+.evarniva-building{position:absolute;z-index:-1;right:8%;bottom:-12%;width:32%;height:88%;background:linear-gradient(145deg,#dceaff,#7eaddc 60%,#315e91);clip-path:polygon(14% 12%,78% 0,100% 100%,0 100%);opacity:.82}
+.evarniva-building:before{content:"";position:absolute;inset:12% 15% 0;background:repeating-linear-gradient(90deg,transparent 0 18%,rgba(16,39,70,.42) 18% 21%),repeating-linear-gradient(0deg,transparent 0 16%,rgba(16,39,70,.45) 16% 19%)}
+.evarniva-building i{display:none}
+.evarniva-info{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 32px}
+.evarniva-info h2{font:800 clamp(25px,3vw,34px)/1.1 Manrope;letter-spacing:-1px;margin:10px 0}
+.evarniva-info p{max-width:570px;color:#afc3df;font-size:13px;line-height:1.7;margin:0}
+.evarniva-link{display:inline-flex;align-items:center;gap:12px;flex:0 0 auto;padding:14px 19px;border-radius:30px;background:#4da3ff;color:#061329;font-size:12px;font-weight:800;transition:.2s}
+.evarniva-demo:hover .evarniva-link{background:#78baff;transform:translateX(3px)}
+@media(max-width:760px){.showcase{padding-bottom:58px}.evarniva-preview{padding:14px}.evarniva-visual{min-height:255px;padding:35px 22px}.evarniva-visual strong{font-size:clamp(29px,8vw,40px);max-width:80%}.evarniva-building{right:-5%;width:45%;opacity:.58}.evarniva-info{display:block;padding:23px 20px}.evarniva-info p{font-size:12px}.evarniva-link{margin-top:20px;width:100%;justify-content:center}}
